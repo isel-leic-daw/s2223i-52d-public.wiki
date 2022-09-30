@@ -6,7 +6,7 @@ Example:
 
 ## LEIC52D
 
-* g01 - available, edit with student numbers, separated by commas.
+* g01 - 47230, 47246, 47202
 * g02 - 47147, 47257
 * g03 - 46042, 48270, 48279
 * g04 - available, edit with student numbers, separated by commas.
