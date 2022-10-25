@@ -27,7 +27,7 @@ The presentations will be done in the classroom.
 * 8:45 - available, edit with group number.
 * 9:00 - available, edit with group number.
 * 9:15 - available, edit with group number.
-* 9:45 - available, edit with group number.
+* 9:45 - G01
 * 10:00 - G10
 * 10:15 - G12
 * 10:30 - G14
