@@ -23,7 +23,7 @@ The presentations will be done in the classroom.
 ### Wednesday, 2022-11-02
 
 * 8:15 - g05-2.
-* 8:30 - available, edit with group number.
+* 8:30 - G03
 * 8:45 - available, edit with group number.
 * 9:00 - G07
 * 9:15 - G06
