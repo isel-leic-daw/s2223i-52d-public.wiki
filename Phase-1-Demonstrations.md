@@ -32,7 +32,7 @@ The presentations will be done in the classroom.
 * 10:15 - G12
 * 10:30 - G14
 
-### Friday, 2022-11-03
+### Friday, 2022-11-04
 
 * 9:30 -  G09.
 * 9:45 - G05-1 (44873).
