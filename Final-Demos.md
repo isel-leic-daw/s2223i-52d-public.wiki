@@ -11,7 +11,7 @@
 
 - 14:10-14:30 - available, edit with group number.
 - 14:30-14:50 - available, edit with group number.
-- 14:50-15:10 - available, edit with group number.
+- 14:50-15:10 - G01
 - 15:10-15:30 - g13
 
 ### Friday, 2023-01-06
