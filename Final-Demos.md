@@ -5,7 +5,7 @@
 - 09:30-09:50 - available, edit with group number.
 - 09:50-10:10 - available, edit with group number.
 - 10:10-10:30 - available, edit with group number.
-- 10:30-10:50 - available, edit with group number.
+- 10:30-10:50 - G02
 
 ### Thursday, 2023-01-05
 
