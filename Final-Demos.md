@@ -17,7 +17,7 @@
 ### Friday, 2023-01-06
 
 - 09:30-09:50 - available, edit with group number.
-- 09:50-10:10 - available, edit with group number.
+- 09:50-10:10 - G14
 - 10:10-10:30 - G04
 - 10:30-10:50 - G05-1 (44873).
 - 10:50-11:10 - G09
