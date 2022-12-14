@@ -21,4 +21,4 @@
 - 10:10-10:30 - available, edit with group number.
 - 10:30-10:50 - available, edit with group number.
 - 10:50-11:10 - available, edit with group number.
-- 11:10-11:30 - available, edit with group number.
+- 11:10-11:30 - G05-2
