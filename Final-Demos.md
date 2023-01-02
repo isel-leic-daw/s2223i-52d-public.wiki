@@ -3,7 +3,7 @@
 ### Wednesday, 2023-01-04 
 
 - 09:30-09:50 - available, edit with group number.
-- 09:50-10:10 - available, edit with group number.
+- 09:50-10:10 - G07.
 - 10:10-10:30 - G06
 - 10:30-10:50 - G02
 
