@@ -10,4 +10,4 @@
 - 12:00-13:00 - G02, 47257, 47147.
 - 14:30-15:30 - G07, 44838, 44869
 - 15:30-16:30 - available, edit with group and student numbers.
-- 17:30-18:30 - available, edit with group and student numbers.
+- 17:30-18:30 - G10 46023, 46089, 46108
