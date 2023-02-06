@@ -6,7 +6,7 @@
 
 ## Tuesday, 2023-02-14
 
-- 10:00-11:00 - available, edit with group and student numbers.
+- 10:00-11:00 - G09
 - 12:00-13:00 - available, edit with group and student numbers.
 - 14:30-15:30 - G07, 44838, 44869
 - 15:30-16:30 - available, edit with group and student numbers.
