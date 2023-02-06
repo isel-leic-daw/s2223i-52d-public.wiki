@@ -1,7 +1,7 @@
 ## Monday, 2023-02-13
 
 - 15:30-16:30 - G03, 48270, 48279
-- 16:30-17:30 - available, edit with group and student numbers.
+- 16:30-17:30 - G4, 47240, 45935, 47283 
 - 17:30-18:30 - available, edit with group and student numbers.
 
 ## Tuesday, 2023-02-14
